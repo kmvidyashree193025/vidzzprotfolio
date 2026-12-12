@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Vidya Shree K.M, a Second-Year Computer Science and Engineering (CSE) student and aspiring software developer.">
+  <title>Vidya Shree K.M | CSE Student &amp; Aspiring Software Developer</title>
+  <!-- Link to the external stylesheet using a relative path -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION BAR ================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>PORTFOLIO</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main-content">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <!-- Left column: Introduction and Call-to-Action buttons -->
+        <div class="hero-content">
+          <p class="hero-greeting">HELLO, I&apos;M</p>
+          <h1 id="hero-heading" class="hero-name">Vidya Shree K.M</h1>
+          <p class="hero-role">Aspiring Software Developer | CSE Student</p>
+          <p class="hero-intro">
+            I am a passionate Computer Science and Engineering student interested in programming,
+            problem-solving, and software development. I am continuously improving my technical
+            skills and exploring opportunities to learn, collaborate, and build useful projects.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Projects &#8599;</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Right column: CSS-designed profile avatar and coding-inspired visual element -->
+        <div class="hero-visual">
+          <!-- CSS-designed profile avatar card (replace with an <img> tag later if desired) -->
+          <div class="avatar-card">
+            <div class="avatar-circle" role="img" aria-label="Profile avatar placeholder for Vidya Shree K.M">
+              <span class="avatar-initials">VS</span>
+            </div>
+            <div class="avatar-info">
+              <p class="avatar-title">Second-Year CSE Student</p>
+              <p class="avatar-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open to Learning &amp; Internships
+              </p>
+            </div>
+          </div>
+
+          <!-- Simple coding-inspired terminal card -->
+          <div class="code-card" aria-label="Coding profile snippet">
+            <div class="code-card-header">
+              <span class="window-dot dot-red" aria-hidden="true"></span>
+              <span class="window-dot dot-yellow" aria-hidden="true"></span>
+              <span class="window-dot dot-green" aria-hidden="true"></span>
+              <span class="code-filename">profile.py</span>
+            </div>
+            <pre class="code-snippet"><code><span class="code-keyword">class</span> <span class="code-type">CSEStudent</span>:
+    <span class="code-var">name</span> = <span class="code-string">&quot;Vidya Shree K.M&quot;</span>
+    <span class="code-var">year</span> = <span class="code-string">&quot;2nd Year B.E. / B.Tech.&quot;</span>
+    <span class="code-var">focus</span> = [<span class="code-string">&quot;DSA&quot;</span>, <span class="code-string">&quot;Python&quot;</span>, <span class="code-string">&quot;Java&quot;</span>, <span class="code-string">&quot;C&quot;</span>]
+    <span class="code-var">goal</span> = <span class="code-string">&quot;Software Development&quot;</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">INTRODUCTION</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <article class="about-card">
+          <p>
+            I am a second-year Computer Science and Engineering (CSE) student with a strong interest
+            in programming, data structures, algorithms, and software development. My academic
+            journey is centered on building a solid foundation in core computer science concepts
+            while applying them to practical problem-solving.
+          </p>
+          <p>
+            I believe in continuous learning, logical thinking, and writing clean, structured code.
+            Whether I am practicing algorithmic challenges or developing beginner-friendly software
+            applications, I enjoy breaking down complex problems into clear, manageable steps and
+            collaborating with peers to grow as an aspiring software developer.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS SECTION ================= -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">CORE COMPETENCIES</p>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Foundational computer science areas and programming languages I am actively building and practicing.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: DSA -->
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">&#8984;</div>
+            <h3 class="card-title">Data Structures &amp; Algorithms (DSA)</h3>
+            <p class="card-text">
+              Logic &amp; problem-solving through arrays, strings, linked lists, stacks, queues,
+              searching, and sorting algorithms.
+            </p>
+          </article>
+
+          <!-- Skill 2: Python -->
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">Py</div>
+            <h3 class="card-title">Python Programming</h3>
+            <p class="card-text">
+              Programming fundamentals, clean syntax, functions, file handling, and writing
+              readable scripts for problem-solving.
+            </p>
+          </article>
+
+          <!-- Skill 3: Java -->
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">J</div>
+            <h3 class="card-title">Java Programming</h3>
+            <p class="card-text">
+              Object-oriented programming concepts including classes, objects, inheritance,
+              encapsulation, and structured application logic.
+            </p>
+          </article>
+
+          <!-- Skill 4: C Programming -->
+          <article class="card skill-card">
+            <div class="skill-icon" aria-hidden="true">C</div>
+            <h3 class="card-title">C Programming</h3>
+            <p class="card-text">
+              Core programming concepts, control structures, functions, arrays, pointers,
+              and understanding how memory works under the hood.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">PORTFOLIO WORK</p>
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Academic and sample projects demonstrating programming fundamentals, problem-solving,
+            and web development.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Sample Project</span>
+              <h3 class="card-title">Student Record Management System</h3>
+              <p class="card-text">
+                A console-based application designed to store, search, update, and display student
+                academic records efficiently using structured file handling and modular functions.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li class="tech-tag">C / Python</li>
+                <li class="tech-tag">File Handling</li>
+                <li class="tech-tag">Data Structures</li>
+              </ul>
+              <!-- Replace this placeholder span with an <a> link once your GitHub repository is live -->
+              <span class="project-link-placeholder">Source Code: [Repository Link Placeholder]</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Sample Project</span>
+              <h3 class="card-title">Bus Ticket Booking Simulation</h3>
+              <p class="card-text">
+                A menu-driven booking simulation that allows users to view available routes, select
+                seats, book or cancel tickets, and generate a structured booking summary.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li class="tech-tag">C / Python</li>
+                <li class="tech-tag">Control Flow</li>
+                <li class="tech-tag">Logic Design</li>
+              </ul>
+              <!-- Replace this placeholder span with an <a> link once your GitHub repository is live -->
+              <span class="project-link-placeholder">Source Code: [Repository Link Placeholder]</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Sample Project</span>
+              <h3 class="card-title">Personal Portfolio Website</h3>
+              <p class="card-text">
+                A responsive, dark-themed developer portfolio built from scratch using semantic
+                HTML5 and modern CSS3 Flexbox and Grid without any external frameworks.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS3</li>
+                <li class="tech-tag">Responsive Design</li>
+              </ul>
+              <!-- Replace this placeholder span with an <a> link once your GitHub repository is live -->
+              <span class="project-link-placeholder">Source Code: [Repository Link Placeholder]</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">ACADEMIC BACKGROUND</p>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <article class="education-card">
+          <div class="education-main">
+            <span class="education-year">Second Year (Ongoing)</span>
+            <h3 class="education-degree">
+              Bachelor of Engineering (B.E.) / Bachelor of Technology (B.Tech.) in Computer Science and Engineering
+            </h3>
+            <p class="education-college">[Your College Name]</p>
+          </div>
+          <div class="education-meta">
+            <p class="meta-label">Expected Graduation</p>
+            <p class="meta-value">[Expected Graduation Year]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CURRENTLY LEARNING SECTION ================= -->
+    <section id="learning" class="section" aria-labelledby="learning-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">CONTINUOUS GROWTH</p>
+          <h2 id="learning-heading" class="section-title">Currently Learning</h2>
+          <p class="section-subtitle">
+            Areas I am focusing on right now to prepare for software development internships and placements.
+          </p>
+        </div>
+
+        <div class="learning-grid">
+          <article class="card learning-card">
+            <h3 class="card-title">DSA Practice</h3>
+            <p class="card-text">
+              Solving step-by-step coding problems to strengthen algorithmic thinking, time
+              complexity awareness, and pattern recognition.
+            </p>
+          </article>
+
+          <article class="card learning-card">
+            <h3 class="card-title">Improving Python &amp; Java</h3>
+            <p class="card-text">
+              Writing cleaner object-oriented Java programs and building stronger problem-solving
+              fluency with Python standard libraries.
+            </p>
+          </article>
+
+          <article class="card learning-card">
+            <h3 class="card-title">Strengthening C Fundamentals</h3>
+            <p class="card-text">
+              Deepening understanding of pointers, structures, dynamic memory concepts, and low-level
+              program execution.
+            </p>
+          </article>
+
+          <article class="card learning-card">
+            <h3 class="card-title">Learning Web Development</h3>
+            <p class="card-text">
+              Mastering semantic HTML5, responsive CSS3 layouts, accessibility best practices,
+              and clean user interface design.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card">
+          <div class="section-header contact-header">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2 id="contact-heading" class="section-title">Contact Me</h2>
+            <p class="contact-cta">
+              I am eager to connect with fellow students, mentors, and recruiters for learning
+              collaborations, project feedback, and internship opportunities. Feel free to reach out!
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Placeholder Email: Replace with <a href="mailto:your.email@example.com"> when ready -->
+            <div class="contact-item">
+              <p class="contact-label">Email</p>
+              <p class="contact-value">[your.email@example.com]</p>
+            </div>
+
+            <!-- Placeholder GitHub: Replace with <a href="https://github.com/username" target="_blank" rel="noopener noreferrer"> when ready -->
+            <div class="contact-item">
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">[github.com/your-username]</p>
+            </div>
+
+            <!-- Placeholder LinkedIn: Replace with <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer"> when ready -->
+            <div class="contact-item">
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">[linkedin.com/in/your-profile]</p>
+            </div>
+          </div>
+
+          <div class="contact-footer-cta">
+            <a href="#home" class="btn btn-secondary">Back to Top &#8593;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-name">Vidya Shree K.M &mdash; CSE Engineering Student</p>
+      <p class="footer-copy">&copy; 2026 Vidya Shree K.M. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
